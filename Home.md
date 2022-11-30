@@ -27,9 +27,9 @@ Welcome to the Dell-XPS-9370-Hackintosh-Opencore wiki!
 
 - Whats Not Working?
 
-Thunderbolt connections only work if devices are connected on boot.
+*  Thunderbolt connections only work if devices are connected on boot.
 
 
 - What Works?
 
-Everything Else!
+* Everything Else!
